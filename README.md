@@ -59,6 +59,7 @@ register_page.dart
       );
     }
   }
+<img width="1920" height="1080" alt="Screenshot (403)" src="https://github.com/user-attachments/assets/1ed1f83d-6a3d-40c4-9d1e-b54ff9bd224a" />
 
   // Bikin fungsi kecil buat nampilin error, biar rapi
   void _showErrorDialog(String title, String content) {
